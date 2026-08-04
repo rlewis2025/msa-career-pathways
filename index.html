@@ -250,6 +250,38 @@
     max-width: 560px;
     line-height: 1.7;
   }
+  .outcome-context-callout {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .outcome-context-callout i {
+    flex-shrink: 0;
+    font-size: 19px;
+    margin-top: 2px;
+  }
+  .outcome-context-callout p + p { margin-top: 10px; }
+  .hero-outcome-context {
+    max-width: 680px;
+    margin-top: 22px;
+    color: rgba(255,255,255,0.82);
+    background: rgba(201,168,76,0.10);
+    border: 1px solid rgba(201,168,76,0.32);
+    border-left: 4px solid var(--gold-light);
+  }
+  .hero-outcome-context i { color: var(--gold-light); }
+  .section-outcome-context {
+    margin: -8px 0 24px;
+    color: var(--text-secondary);
+    background: var(--gold-xlight);
+    border: 1px solid #E5D5A0;
+    border-left: 4px solid var(--gold-dark);
+  }
+  .section-outcome-context i { color: var(--gold-dark); }
   .hero-stats {
     display: flex;
     flex-direction: column;
@@ -1837,6 +1869,10 @@ nav { border-bottom-width: 2px; }
 <p class="hero-eyebrow">Master of Science in Accountancy · STEM-Certified · Career Pathway Guide</p>
 <h1 class="hero-title">MSA Career <em>Pathways</em></h1>
 <p class="hero-subtitle">Use this site as your MSA exploration and job-search planning guide. You do not have to “pick a path and be done.” Start by comparing the most common MSA outcomes — public accounting, tax, advisory, corporate accounting, FP&amp;A, internal audit, and accounting analytics — then narrow your target as you learn from coursework, employer research, alumni conversations, and coaching.</p>
+<aside aria-label="How to interpret career outcomes" class="outcome-context-callout hero-outcome-context">
+<i aria-hidden="true" class="ti ti-info-circle"></i>
+<p>As you explore, keep in mind that these outcomes represent the careers of the entire graduating class. They are intended to illustrate the variety of career paths MSA graduates pursue; not the likelihood of receiving an offer from any particular employer. Every student's recruiting journey is unique, and your career coach can help you build a strategy based on your background, interests, and goals.</p>
+</aside>
 </div>
 <div class="hero-stats">
 <div class="hero-stat">
@@ -2206,7 +2242,14 @@ nav { border-bottom-width: 2px; }
 <div class="section-title">Career Outcome Trends</div>
 <div class="section-desc">Use these outcomes as context for exploration, not as a rule for what you must choose. Public accounting remains the largest MSA destination, but non-public, industry, finance, advisory, and analytics paths are also real options. Use the data to ask better questions about fit, timing, employers, and next steps.</div>
 </div>
-</div><div class="return-link-row"><a class="return-link js-return-link" data-default-href="#pathways" href="#pathways"><i aria-hidden="true" class="ti ti-arrow-left"></i> Return to Pathways</a><a class="return-link" href="#pathways"><i aria-hidden="true" class="ti ti-road"></i> Pathways home</a></div>
+</div><aside aria-label="Career outcome data context" class="outcome-context-callout section-outcome-context">
+<i aria-hidden="true" class="ti ti-chart-bar"></i>
+<div>
+<p>The employment data in this section reflects outcomes for all MSA graduates, including students who entered the program with prior internships, return offers, employer sponsorships, or other advantages. Your individual recruiting experience may look different depending on your background, timeline, and career goals.</p>
+<p>Career outcomes are intended to illustrate the range of opportunities available, not to predict the likelihood of receiving an offer from any specific employer. Work closely with your career coach to develop a recruiting strategy that's right for you.</p>
+</div>
+</aside>
+<div class="return-link-row"><a class="return-link js-return-link" data-default-href="#pathways" href="#pathways"><i aria-hidden="true" class="ti ti-arrow-left"></i> Return to Pathways</a><a class="return-link" href="#pathways"><i aria-hidden="true" class="ti ti-road"></i> Pathways home</a></div>
 <div class="insight-row">
 <div class="insight-card">
 <span class="insight-num">~79%</span>
