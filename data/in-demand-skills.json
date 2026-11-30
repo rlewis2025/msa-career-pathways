@@ -1,0 +1,106 @@
+{
+  "program": "msa",
+  "programName": "MS in Accountancy",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "strategies",
+  "planSelect": "msaPlanTarget",
+  "roles": [
+    {
+      "id": "msa-1",
+      "title": "Audit / Assurance Intern",
+      "codes": "[J09]",
+      "hard": "Financial reporting; GAAP; sampling; audit software; Excel.",
+      "soft": "Professional skepticism; reliable documentation; client tone.",
+      "evidence": "Submit GAAP tie-out and well-supported exception conclusion.",
+      "eligibility": "Crowe sample asks students to plan for credential eligibility by firm office/start date.",
+      "stage": "internship",
+      "builderKey": "audit-associate",
+      "planValue": "public-audit"
+    },
+    {
+      "id": "msa-2",
+      "title": "Tax Intern",
+      "codes": "[J45]",
+      "hard": "Tax law research; returns; Excel; entity/individual accounting.",
+      "soft": "Precision; ethical judgment; collaborative review.",
+      "evidence": "Write a tax-issue memo with sources and assumption reconciliation.",
+      "eligibility": "PwC 2027 sample lists GPA and CPA exam education rules; verify specific state and firm requirements.",
+      "stage": "internship",
+      "builderKey": "tax-associate",
+      "planValue": "public-tax"
+    },
+    {
+      "id": "msa-3",
+      "title": "Forensic Accounting Intern (graduate specific)",
+      "codes": "[J44]",
+      "hard": "Financial-statement analysis; Excel; loss modeling; insurance/business interruption.",
+      "soft": "Investigative questioning; defensible writing; client service.",
+      "evidence": "Quantify hypothetical business-interruption loss and show sensitivity.",
+      "eligibility": "AIG 2027 sample targeted masters students with specific graduation timing and office schedule.",
+      "stage": "internship",
+      "builderKey": "advisory-associate",
+      "planValue": "public-advisory"
+    },
+    {
+      "id": "msa-4",
+      "title": "Audit / Assurance Associate",
+      "codes": "[J14, J15]",
+      "hard": "US GAAP; internal control evaluation; audit evidence; advanced Excel.",
+      "soft": "Integrity; detail; client communication.",
+      "evidence": "Explain audit risk, materiality and a finding you would escalate.",
+      "eligibility": "KPMG/BDO 2027 associates; CPA coursework and office requirements vary.",
+      "stage": "full-time",
+      "builderKey": "audit-associate",
+      "planValue": "public-audit"
+    },
+    {
+      "id": "msa-5",
+      "title": "Tax Associate / Tax Advisory Analyst",
+      "codes": "[J47]",
+      "hard": "Federal/state tax; research; Excel; documentation; entity accounting.",
+      "soft": "Reasoned interpretation; responsiveness; quality control.",
+      "evidence": "Prepare an entity tax memo and a quality review list.",
+      "eligibility": "KPMG 2027 campus jobs include many tax specializations; some require a JD, so verify the specific job.",
+      "stage": "full-time",
+      "builderKey": "tax-associate",
+      "planValue": "public-tax"
+    },
+    {
+      "id": "msa-6",
+      "title": "Tech Risk / IT Assurance Associate",
+      "codes": "[J15, J14]",
+      "hard": "ITGCs; SOC/SOX; access and change controls; SQL/data analysis optional.",
+      "soft": "Controls questioning; client explanation; skepticism.",
+      "evidence": "Create risk-control matrix and 2-slide remediation proposal.",
+      "eligibility": "2027 BDO/KPMG assurance tech risk; certificates may be valued; eligibility varies.",
+      "stage": "full-time",
+      "builderKey": "advisory-associate",
+      "planValue": "public-advisory"
+    },
+    {
+      "id": "msa-7",
+      "title": "Tax / Audit Associate, Carolinas offices",
+      "codes": "[J13]",
+      "hard": "Audit procedures or returns; accounting research; financial reports; Excel.",
+      "soft": "Ownership; adaptability; professional judgment.",
+      "evidence": "Build story showing accurate work under time pressure and proactive issue escalation.",
+      "eligibility": "CLA sample targeted Jan 2027 and offices including Winston-Salem, Raleigh, Charlotte; check fit/timing.",
+      "stage": "full-time",
+      "builderKey": "tax-associate",
+      "planValue": "public-tax"
+    },
+    {
+      "id": "msa-8",
+      "title": "Forensic Accounting Analyst",
+      "codes": "[J16]",
+      "hard": "Financial modeling; accounting records; loss quantification; MS Excel.",
+      "soft": "Fact-based skepticism; persuasive documentation; empathy.",
+      "evidence": "Defend a loss calculation, data limitations and a clear expert-style summary.",
+      "eligibility": "AIG 2027 sample specifically called for a qualifying masters degree and work-location conditions.",
+      "stage": "full-time",
+      "builderKey": "advisory-associate",
+      "planValue": "public-advisory"
+    }
+  ]
+}
