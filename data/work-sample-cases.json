@@ -1,0 +1,231 @@
+{
+  "program": "msa",
+  "status": "All cases and KPI records are illustrative, fictional and not live employer data",
+  "reviewed": "2026-11-30",
+  "cases": {
+    "msa-1": {
+      "problem": "Fictional case: Audit client has financial statement discrepancies.",
+      "deliverable": "GAAP tie-out, assertion workpaper and conclusion memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Workpapers complete",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        },
+        {
+          "name": "Open exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Evidence traceability",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "msa-2": {
+      "problem": "Fictional case: Entity tax records lack adequate supporting authority.",
+      "deliverable": "Tax research and documented assumptions memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Source verification",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Unresolved items",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 9
+        },
+        {
+          "name": "Calculation checks",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msa-3": {
+      "problem": "Fictional case: Business interruption loss uses incomplete records.",
+      "deliverable": "Forensic loss model with assumptions and sensitivity",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Records reconciled",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Unexplained loss variance",
+          "unit": "%",
+          "direction": "down",
+          "target": 5,
+          "start": 18
+        },
+        {
+          "name": "Case documentation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msa-4": {
+      "problem": "Fictional case: Audit revenue evidence conflicts across reporting periods.",
+      "deliverable": "Assertion matrix, materiality and exception memo",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Evidence coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "Open exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Controls tested",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msa-5": {
+      "problem": "Fictional case: Different entities apply inconsistent state tax treatments.",
+      "deliverable": "Sourced entity tax issue memo and reviewer checklist",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Positions verified",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        },
+        {
+          "name": "Review exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        },
+        {
+          "name": "Memo completeness",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    },
+    "msa-6": {
+      "problem": "Fictional case: IT assurance client lacks access-control documentation.",
+      "deliverable": "ITGC controls test and remediation presentation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Change control coverage",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 61
+        },
+        {
+          "name": "Open ITGC issues",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 9
+        },
+        {
+          "name": "Review documentation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "msa-7": {
+      "problem": "Fictional case: Audit and tax engagement faces tight deadline.",
+      "deliverable": "Reconciliation pack and escalation-ready review plan",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Reconciliation completion",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        },
+        {
+          "name": "Outstanding requests",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 8
+        },
+        {
+          "name": "Review quality",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 70
+        }
+      ]
+    },
+    "msa-8": {
+      "problem": "Fictional case: Forensic records contain disputed charges and losses.",
+      "deliverable": "Defensible loss model and executive findings brief",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Records verified",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 68
+        },
+        {
+          "name": "Unexplained variances",
+          "unit": "%",
+          "direction": "down",
+          "target": 5,
+          "start": 18
+        },
+        {
+          "name": "Review traceability",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 60
+        }
+      ]
+    }
+  }
+}
